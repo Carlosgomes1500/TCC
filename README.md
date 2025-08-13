@@ -1,2 +1,2 @@
 # TCC
-Tcc feito para adquirir o grau de engenharia da construção
+Tcc feito para adquirir o grau de engenheiro da construção
